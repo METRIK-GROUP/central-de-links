@@ -159,7 +159,7 @@
 
   <div class="mx-auto max-w-[680px] px-4 py-8">
 
-    <!-- ====== MURO DE ACESSO (vira sábado 23/01 23h59) ====== -->
+    <!-- ====== MURO DE ACESSO (vira sábado 30/01 23h59) ====== -->
     <div id="muro" style="display:none">
       <div class="rounded-2xl border border-border bg-card p-6 sm:p-8 mt-4">
         <img src="/ed7/img/logo-implementacao.png" alt="" class="h-8 w-auto mb-5 opacity-0 pointer-events-none absolute">
@@ -230,8 +230,8 @@
             <p class="font-bold text-white text-base mb-1">Aula ao vivo · Dia 1</p>
 
             <div data-day-state="upcoming">
-              <p class="text-sm text-[#aaa] mb-1">Evento começa em <span class="text-white font-semibold">16 de janeiro</span> às <span class="text-white font-semibold">09h</span>.</p>
-              <p class="text-xs text-[#777] mb-4">Link liberado 1h antes — às 08h do dia 16/01.</p>
+              <p class="text-sm text-[#aaa] mb-1">Evento começa em <span class="text-white font-semibold">23 de janeiro</span> às <span class="text-white font-semibold">09h</span>.</p>
+              <p class="text-xs text-[#777] mb-4">Link liberado 1h antes — às 08h do dia 23/01.</p>
               <span class="inline-flex items-center gap-2 bg-[#2a2a2a] text-[#bbb] text-xs font-semibold px-3.5 py-2 rounded-full">
                 <svg xmlns="http://www.w3.org/2000/svg" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
                 Em breve
@@ -275,8 +275,8 @@
             <p class="font-bold text-white text-base mb-1">Aula ao vivo · Dia 2</p>
 
             <div data-day-state="upcoming">
-              <p class="text-sm text-[#aaa] mb-1">Evento começa em <span class="text-white font-semibold">17 de janeiro</span> às <span class="text-white font-semibold">09h</span>.</p>
-              <p class="text-xs text-[#777] mb-4">Link liberado 1h antes — às 08h do dia 17/01.</p>
+              <p class="text-sm text-[#aaa] mb-1">Evento começa em <span class="text-white font-semibold">24 de janeiro</span> às <span class="text-white font-semibold">09h</span>.</p>
+              <p class="text-xs text-[#777] mb-4">Link liberado 1h antes — às 08h do dia 24/01.</p>
               <span class="inline-flex items-center gap-2 bg-[#2a2a2a] text-[#bbb] text-xs font-semibold px-3.5 py-2 rounded-full">
                 <svg xmlns="http://www.w3.org/2000/svg" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
                 Em breve
@@ -1330,7 +1330,7 @@ O resultado final deve transmitir a sensação de um vídeo editorial de arquite
         <p id="selo-impl" class="text-[10px] uppercase tracking-[0.18em] font-bold text-accent mb-3">As matrículas estão abertas</p>
         <h2 class="text-white font-bold text-xl sm:text-2xl leading-snug">Vamos continuar nos desenvolvendo juntos?</h2>
         <p class="text-sm text-[#a9b3b2] mt-2 mb-5 leading-relaxed">A <span class="text-white font-semibold">Implementação Projeto de Primeira + IA</span> é o programa de seis semanas para ir do caos à ordem no seu escritório, com acompanhamento semanal, treinamento e documentação pronta para usar. Não é mais um curso para pegar pó, é ação real para sair da inércia que a rotina criou no seu crescimento.</p>
-        <!-- DESCONTO DO EVENTO: só domingo 17/01, até 23h59 (o bloco some sozinho à meia-noite) -->
+        <!-- DESCONTO DO EVENTO: só domingo 24/01, até 23h59 (o bloco some sozinho à meia-noite) -->
         <div data-fase="desconto" class="rounded-xl border border-[#ff6b5e]/35 bg-[#ff6b5e]/10 px-4 py-3.5 mb-5">
           <p class="text-[10px] uppercase tracking-[0.16em] font-bold text-[#ff9a8f]">Só hoje, até 23h59</p>
           <p class="text-white font-bold text-lg leading-snug mt-1">R$ 1.000 de desconto para quem entrar hoje</p>
@@ -1351,8 +1351,8 @@ O resultado final deve transmitir a sensação de um vídeo editorial de arquite
     <script>
     (function () {
       var INICIO = Number.POSITIVE_INFINITY; // PENDENTE Ed.9: convite da Implementação desligado até o Rodrigo definir preço, desconto, fim do carrinho e início da turma
-      var FIM_DESCONTO = Date.UTC(2027, 0, 18, 3, 0, 0); // segunda 19/10/2026, 0h BRT: acaba o desconto de R$ 1.000 (mesma virada do site)
-      var FIM = Date.UTC(2027, 0, 30, 3, 0, 0);    // sexta 30/10/2026, 23h59 BRT: fim do carrinho da Ed.9
+      var FIM_DESCONTO = Date.UTC(2027, 0, 25, 3, 0, 0); // segunda 25/01/2027, 0h BRT: acaba o desconto de R$ 1.000 (mesma virada do site)
+      var FIM = Date.UTC(2027, 1, 6, 3, 0, 0);    // sexta 05/02/2027, 23h59 BRT: fim do carrinho da Ed.9
       var INICIO_BARRA = INICIO; // a barra do topo aparece junto com o convite
       var nums = document.getElementById('cd-nums'), caixa = document.getElementById('cd-box'), bloco = document.getElementById('convite-impl'), barra = document.getElementById('cd-barra'), bimpl = document.getElementById('barra-impl'), t;
       // Fase "desconto" até a meia-noite de domingo; depois "aberto" até o fim do carrinho.
@@ -1397,12 +1397,12 @@ O resultado final deve transmitir a sensação de um vídeo editorial de arquite
 
   <script>
   /* ====== ACESSO APÓS A VIRADA ======
-     Até sábado 23/01 23h59 a central fica aberta para todo mundo (ação de replay).
+     Até sábado 30/01 23h59 a central fica aberta para todo mundo (ação de replay).
      Depois disso, só abre para quem tem a gravação ou a Implementação vigente
      (compra aprovada nos últimos 365 dias), conferida ao vivo no banco pelo launch-dashboard.
      Para a próxima edição, basta mudar VIRADA e SELO; o ENDPOINT não depende de edição. */
   (function () {
-    var VIRADA   = Date.UTC(2027, 0, 24, 2, 59, 0);          // sábado 23/01/2027, 23h59 BRT (fim do replay aberto; carrinho da Implementação da Ed.9: PENDENTE)
+    var VIRADA   = Date.UTC(2027, 0, 31, 2, 59, 0);          // sábado 30/01/2027, 23h59 BRT (fim do replay aberto; carrinho da Implementação da Ed.9: PENDENTE)
     var ENDPOINT = 'https://dashboard.rodrigorosar.com.br/api/public/central-acesso';
     var SELO     = 'wpdp09-acesso';
 
@@ -1420,7 +1420,7 @@ O resultado final deve transmitir a sensação de um vídeo editorial de arquite
       var travado = precisaMuro();
       muro.style.display = travado ? '' : 'none';
       conteudo.style.display = travado ? 'none' : '';
-      // a barra da Implementação só existe a partir de domingo 17/01, 11h30 BRT (abertura do carrinho)
+      // a barra da Implementação só existe a partir de domingo 24/01, 11h30 BRT (abertura do carrinho)
       if (barra) barra.style.display = (travado || true /* PENDENTE Ed.9: barra da Implementação desligada (ver INICIO) */) ? 'none' : '';
     }
     aplica();
@@ -1497,38 +1497,38 @@ O resultado final deve transmitir a sensação de um vídeo editorial de arquite
 
     // ============================================================
     // Time-gated releases — BRT (UTC-3). Comparações em UTC absoluto.
-    //   16/01/2027 08h BRT = 11:00 UTC  | 12h BRT = 15:00 UTC
-    //   17/01/2027 08h BRT = 11:00 UTC  | 12h BRT = 15:00 UTC
+    //   23/01/2027 08h BRT = 11:00 UTC  | 12h BRT = 15:00 UTC
+    //   24/01/2027 08h BRT = 11:00 UTC  | 12h BRT = 15:00 UTC
     // ============================================================
     const STREAM = {
-      day1: { at: Date.UTC(2027, 0, 16, 11, 0, 0), href: 'https://rodrigorosar.com.br/workshop-dia1' },
-      day2: { at: Date.UTC(2027, 0, 17, 11, 0, 0), href: 'https://rodrigorosar.com.br/workshop-dia2' },
-      endAt: Date.UTC(2027, 0, 17, 21, 0, 0)
+      day1: { at: Date.UTC(2027, 0, 23, 11, 0, 0), href: 'https://rodrigorosar.com.br/workshop-dia1' },
+      day2: { at: Date.UTC(2027, 0, 24, 11, 0, 0), href: 'https://rodrigorosar.com.br/workshop-dia2' },
+      endAt: Date.UTC(2027, 0, 24, 21, 0, 0)
     };
     const MATERIALS = {
       // Abertura das seções de cada dia (junto com o primeiro material do dia).
-      'materials-day1': Date.UTC(2027, 0, 16, 12, 20, 0),   // sáb 09h20 BRT
-      'materials-day2': Date.UTC(2027, 0, 17, 11, 50, 0),   // dom 08h50 BRT
+      'materials-day1': Date.UTC(2027, 0, 23, 12, 20, 0),   // sáb 09h20 BRT
+      'materials-day2': Date.UTC(2027, 0, 24, 11, 50, 0),   // dom 08h50 BRT
 
       // ---- SÁBADO · cada bloco libera 30 min antes de começar na aula ----
-      'd1-01': Date.UTC(2027, 0, 16, 12, 20, 0),   // 09h20 · /01 começa 09h52
-      'd1-04': Date.UTC(2027, 0, 16, 13, 35, 0),   // 10h35 · /04 começa 11h07
-      'd1-05': Date.UTC(2027, 0, 16, 14, 0, 0),   // 11h00 · /05 começa 11h31
-      'd1-06': Date.UTC(2027, 0, 16, 16, 30, 0),   // 13h30 · /06 começa 14h00
-      'd1-07': Date.UTC(2027, 0, 16, 16, 55, 0),   // 13h55 · /07 começa 14h25
-      'd1-08': Date.UTC(2027, 0, 16, 17, 20, 0),   // 14h20 · /08 começa 14h50
-      'd1-09': Date.UTC(2027, 0, 16, 18, 30, 0),   // 15h30 · /09 skill começa 16h00
-      'd1-10': Date.UTC(2027, 0, 16, 19, 15, 0),   // 16h15 · /10 cowork começa 16h43
+      'd1-01': Date.UTC(2027, 0, 23, 12, 20, 0),   // 09h20 · /01 começa 09h52
+      'd1-04': Date.UTC(2027, 0, 23, 13, 35, 0),   // 10h35 · /04 começa 11h07
+      'd1-05': Date.UTC(2027, 0, 23, 14, 0, 0),   // 11h00 · /05 começa 11h31
+      'd1-06': Date.UTC(2027, 0, 23, 16, 30, 0),   // 13h30 · /06 começa 14h00
+      'd1-07': Date.UTC(2027, 0, 23, 16, 55, 0),   // 13h55 · /07 começa 14h25
+      'd1-08': Date.UTC(2027, 0, 23, 17, 20, 0),   // 14h20 · /08 começa 14h50
+      'd1-09': Date.UTC(2027, 0, 23, 18, 30, 0),   // 15h30 · /09 skill começa 16h00
+      'd1-10': Date.UTC(2027, 0, 23, 19, 15, 0),   // 16h15 · /10 cowork começa 16h43
 
       // ---- DOMINGO ----
-      'd2-01': Date.UTC(2027, 0, 17, 11, 50, 0),   // 08h50 · /01 começa 09h22
-      'd2-03': Date.UTC(2027, 0, 17, 13, 15, 0),   // 10h15 · /02 detalhamento com IA
-      'd2-07': Date.UTC(2027, 0, 17, 16, 30, 0),   // 13h30 · /06 começa 14h00
-      'd2-08': Date.UTC(2027, 0, 17, 18, 20, 0),   // 15h20 · /08 começa 15h50
-      'd2-09': Date.UTC(2027, 0, 17, 18, 40, 0),   // 15h40 · /09 começa 16h10
+      'd2-01': Date.UTC(2027, 0, 24, 11, 50, 0),   // 08h50 · /01 começa 09h22
+      'd2-03': Date.UTC(2027, 0, 24, 13, 15, 0),   // 10h15 · /02 detalhamento com IA
+      'd2-07': Date.UTC(2027, 0, 24, 16, 30, 0),   // 13h30 · /06 começa 14h00
+      'd2-08': Date.UTC(2027, 0, 24, 18, 20, 0),   // 15h20 · /08 começa 15h50
+      'd2-09': Date.UTC(2027, 0, 24, 18, 40, 0),   // 15h40 · /09 começa 16h10
 
       // O presente. Libera junto com o bloco /10 do domingo.
-      'bonus-render':   Date.UTC(2027, 0, 17, 19, 15, 0)    // dom 16h15 BRT
+      'bonus-render':   Date.UTC(2027, 0, 24, 19, 15, 0)    // dom 16h15 BRT
     };
 
     function computeDayStates(now) {

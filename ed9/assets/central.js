@@ -15,9 +15,9 @@
     dia2: { abre: Date.parse('2027-01-24T08:00:00-03:00'), fecha: Date.parse('2027-01-24T23:59:00-03:00') }
   };
 
-  /* Venda da gravação: PENDENTE Ed.9. Enquanto for null, o aviso não aparece.
-     Para ligar: Date.parse('2027-01-22T23:59:00-03:00') (exemplo). */
-  var GRAVACAO_FIM = null;
+  /* Venda da gravação da Ed.9: o aviso some sozinho na sexta, 22/01, às 23h59 (Brasília).
+     Para desligar antes, troque por null. */
+  var GRAVACAO_FIM = Date.parse('2027-01-22T23:59:00-03:00');
 
   function faseAtual(agora) {
     if (agora < EVENTO.dia1.abre) return 'antes';
@@ -198,6 +198,9 @@
     if (!el) return;
     function aplica() { el.hidden = !(GRAVACAO_FIM && Date.now() < GRAVACAO_FIM); }
     aplica();
+    // Some no minuto exato do fim das vendas, mesmo com a página aberta.
+    var falta = GRAVACAO_FIM ? GRAVACAO_FIM - Date.now() : 0;
+    if (falta > 0 && falta < 2147483647) setTimeout(aplica, falta + 500);
     doc.addEventListener('visibilitychange', function () { if (!doc.hidden) aplica(); });
   }
 

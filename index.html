@@ -2,329 +2,400 @@
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Central de Links — Workshop Projeto de Primeira + IA</title>
-  <meta name="description" content="Central de links do Workshop Projeto de Primeira + IA">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          fontFamily: {
-            sans: ['Inter', 'sans-serif'],
-            ed: ['"DM Serif Display"', 'serif']
-          },
-          colors: {
-            background: '#FFFFFF',
-            foreground: '#1E1E1E',
-            card: '#FFFFFF',
-            'card-foreground': '#1E1E1E',
-            secondary: '#F5F4F0',
-            muted: '#F5F4F0',
-            'muted-foreground': '#5F5E5A',
-            accent: '#0F766E',
-            'accent-h': '#0D6B63',
-            'accent-foreground': '#FFFFFF',
-            border: '#E8E6DD',
-          },
-          borderRadius: { '2xl': '16px' },
-        }
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Central do Workshop Projeto de Primeira + IA · Ed. 9</title>
+  <meta name="description" content="Central do Workshop Projeto de Primeira + IA, 23 e 24 de janeiro de 2027, ao vivo no Zoom: o que fazer antes, a programação, o grupo VIP e os materiais.">
+  <link rel="canonical" href="https://centraldelinks.rodrigorosar.com.br/">
+  <meta name="theme-color" content="#FFFFFF">
+  <meta name="author" content="Instituto METRIK">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Workshop Projeto de Primeira + IA">
+  <meta property="og:title" content="Central do Workshop Projeto de Primeira + IA">
+  <meta property="og:description" content="23 e 24 de janeiro de 2027, ao vivo no Zoom. Pré-evento, programação, grupo VIP e materiais da aula num lugar só.">
+  <meta property="og:url" content="https://centraldelinks.rodrigorosar.com.br/">
+  <meta property="og:image" content="https://centraldelinks.rodrigorosar.com.br/ed9/assets/img/og-central.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Rodrigo Rosar diante de um monitor cercado de plantas, renders e paletas de projeto">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" type="image/png" sizes="64x64" href="/ed9/assets/img/favicon-64.png">
+  <link rel="apple-touch-icon" href="/ed9/assets/img/apple-touch-icon.png">
+
+  <link rel="preload" href="/ed9/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/ed9/assets/central.css?v=20261207">
+  <script src="/ed9/assets/central.js?v=20261207" defer></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://www.rodrigorosar.com.br/#org",
+        "name": "Instituto METRIK",
+        "url": "https://www.rodrigorosar.com.br/",
+        "logo": "https://centraldelinks.rodrigorosar.com.br/ed9/assets/img/apple-touch-icon.png"
+      },
+      {
+        "@type": "EducationEvent",
+        "@id": "https://centraldelinks.rodrigorosar.com.br/#evento",
+        "name": "Workshop Projeto de Primeira + IA · 9ª edição",
+        "description": "Dois dias ao vivo para arquitetos e designers de interiores organizarem o processo de projeto do escritório e colocarem a IA para trabalhar dentro dele.",
+        "startDate": "2027-01-23T09:00:00-03:00",
+        "endDate": "2027-01-24T17:00:00-03:00",
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OnlineEventAttendanceMode",
+        "inLanguage": "pt-BR",
+        "location": { "@type": "VirtualLocation", "url": "https://centraldelinks.rodrigorosar.com.br/" },
+        "image": "https://centraldelinks.rodrigorosar.com.br/ed9/assets/img/og-central.jpg",
+        "organizer": { "@id": "https://www.rodrigorosar.com.br/#org" },
+        "performer": { "@type": "Person", "name": "Rodrigo Rosar" }
+      },
+      {
+        "@type": "ItemList",
+        "name": "Links do participante",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Pré-evento", "url": "https://centraldelinks.rodrigorosar.com.br/ed9/pre-evento.html" },
+          { "@type": "ListItem", "position": 2, "name": "Central de Links", "url": "https://centraldelinks.rodrigorosar.com.br/ed9/central-links.html" },
+          { "@type": "ListItem", "position": 3, "name": "Suporte", "url": "https://www.rodrigorosar.com.br/suporte" }
+        ]
       }
-    }
+    ]
+  }
   </script>
-  <style>
-    body { font-family: 'Inter', sans-serif; }
-    .scrollbar-hide::-webkit-scrollbar { display: none; }
-    .scrollbar-hide { -ms-overflow-style: none; scrollbar-width: none; }
-  </style>
 </head>
-<body class="min-h-screen bg-background text-foreground">
+<body>
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
 
-  <!-- Hero -->
-  <div class="mx-auto max-w-[680px] px-4 py-8">
-    <div class="w-full aspect-video rounded-2xl flex items-center justify-center mb-6 overflow-hidden bg-secondary">
-      <img
-        src="https://hfoutqzvtartsacbqjhg.supabase.co/storage/v1/object/public/workshop-images/banner.jpg?t=2026-03-13T17:51:20.232Z"
-        alt="Banner do Workshop"
-        class="w-full h-full object-cover"
-      >
-    </div>
-    <h1 class="font-ed text-[2.25rem] sm:text-[2.5rem] text-foreground text-center tracking-tight leading-[1.1]">
-      Workshop Projeto de Primeira + IA
-    </h1>
-    <p class="text-muted-foreground text-center mt-2">15 e 16 de agosto de 2026</p>
-  </div>
 
-  <!-- Cards Section -->
-  <div class="mx-auto max-w-[680px] px-4">
+  <main id="conteudo">
 
-    <!-- Progress Bar -->
-    <div class="pt-16 mb-4">
-      <div class="flex items-center justify-between">
-        <span class="text-[11px] uppercase tracking-[0.12em] font-medium" style="color: #aaa;">Seu progresso</span>
-        <span id="progress-text" class="text-[11px] font-semibold" style="color: #0F766E;">0%</span>
-      </div>
-      <div class="mt-1.5 w-full h-1 rounded-full" style="background-color: #F5F4F0;">
-        <div id="progress-bar" class="h-full rounded-full" style="width: 0%; background-color: #0F766E; transition: width 0.4s;"></div>
-      </div>
-    </div>
-
-    <!-- Cards Grid -->
-    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pb-16">
-
-      <!-- Card: Pré-Evento (ATIVO) -->
-      <div class="relative">
-        <a href="pre-evento.html" class="bg-card border border-border rounded-2xl p-6 block hover:border-accent/30 hover:shadow-sm transition-all">
-          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-accent mb-2"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>
-          <p class="font-bold mt-1 text-foreground">Pré-Evento</p>
-          <p class="text-sm text-muted-foreground">Tudo o que você precisa saber</p>
-        </a>
-        <button type="button" onclick="toggleCheck('pre-evento')" data-card="pre-evento" class="check-btn absolute top-3 right-3 flex items-center justify-center shrink-0 z-20" style="width: 22px; height: 22px; border-radius: 11px; border: 2px solid #D3D1C7; background-color: #F5F4F0; transition: 0.15s; cursor: pointer;"></button>
+    <!-- ===== Herói ===== -->
+    <section class="wrap hero" aria-labelledby="titulo">
+      <div class="hero__text">
+        <p class="kicker enter" style="--i:0">Workshop Projeto de Primeira +&nbsp;IA <span style="white-space:nowrap">· 9ª edição</span></p>
+        <h1 id="titulo" class="display enter" style="--i:1">Central do participante</h1>
+        <p class="lede enter" style="--i:2">Tudo o que você precisa para os dois dias, num lugar só: o que fazer antes, a programação e os materiais da aula.</p>
+        <ul class="facts enter" style="--i:3" aria-label="Quando e onde">
+          <li>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+            <span><strong>23 e 24 de janeiro de 2027</strong>, sábado e domingo</span>
+          </li>
+          <li>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            <span><strong>Das 9h às 17h</strong>, horário de Brasília</span>
+          </li>
+          <li>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 13 5.2 3.5a.5.5 0 0 0 .8-.4V7.9a.5.5 0 0 0-.8-.4L16 11"/><rect width="14" height="12" x="2" y="6" rx="2"/></svg>
+            <span><strong>Ao vivo no Zoom</strong>, a sala abre às 8h</span>
+          </li>
+        </ul>
       </div>
 
-      <!-- Card: Credenciamento (ATIVO) -->
-      <div class="relative">
-        <a href="https://www.rodrigorosar.com.br/wpdp-credenciamento" target="_blank" class="bg-card border border-border rounded-2xl p-6 block hover:border-accent/30 hover:shadow-sm transition-all">
-          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-accent mb-2"><rect width="8" height="4" x="8" y="2" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></svg>
-          <p class="font-bold mt-1 text-foreground">Credenciamento</p>
-          <p class="text-sm text-muted-foreground">Faça aqui seu credenciamento</p>
-        </a>
-        <button type="button" onclick="toggleCheck('credenciamento')" data-card="credenciamento" class="check-btn absolute top-3 right-3 flex items-center justify-center shrink-0 z-20" style="width: 22px; height: 22px; border-radius: 11px; border: 2px solid #D3D1C7; background-color: #F5F4F0; transition: 0.15s; cursor: pointer;"></button>
-      </div>
-
-      <!-- Card: Grupo VIP (ATIVO) -->
-      <div class="relative">
-        <a href="https://chat.whatsapp.com/GfRvf1XPiBw1aIixPmjr8a" target="_blank" class="bg-card border border-border rounded-2xl p-6 block hover:border-accent/30 hover:shadow-sm transition-all">
-          <span class="text-accent">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-          </span>
-          <p class="font-bold mt-1 text-foreground">Grupo VIP</p>
-          <p class="text-sm text-muted-foreground">Entre no grupo exclusivo do evento</p>
-        </a>
-        <button type="button" onclick="toggleCheck('grupo-vip')" data-card="grupo-vip" class="check-btn absolute top-3 right-3 flex items-center justify-center shrink-0 z-20" style="width: 22px; height: 22px; border-radius: 11px; border: 2px solid #D3D1C7; background-color: #F5F4F0; transition: 0.15s; cursor: pointer;"></button>
-      </div>
-
-      <!-- Card: Central de Links (ATIVO) -->
-      <div class="relative">
-        <a href="central-links.html" class="bg-card border border-border rounded-2xl p-6 block hover:border-accent/30 hover:shadow-sm transition-all">
-          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-accent mb-2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>
-          <p class="font-bold mt-1 text-foreground">Central de Links</p>
-          <p class="text-sm text-muted-foreground">Links e downloads do Workshop</p>
-        </a>
-        <button type="button" onclick="toggleCheck('central-links')" data-card="central-links" class="check-btn absolute top-3 right-3 flex items-center justify-center shrink-0 z-20" style="width: 22px; height: 22px; border-radius: 11px; border: 2px solid #D3D1C7; background-color: #F5F4F0; transition: 0.15s; cursor: pointer;"></button>
-      </div>
-
-    </div>
-
-    <!-- CTA Gravação (sai automaticamente após 14/08 23h59 BRT) -->
-    <div id="cta-gravacao" class="bg-secondary border border-border rounded-2xl p-5 sm:p-6 mb-8">
-      <div class="flex flex-col sm:flex-row items-start sm:items-center gap-4">
-        <span class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-card border border-border shrink-0">
-          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-accent"><polygon points="23 7 16 12 23 17 23 7"/><rect width="15" height="14" x="1" y="5" rx="2" ry="2"/></svg>
-        </span>
-        <div class="flex-1">
-          <p class="font-bold text-foreground text-sm sm:text-base">Não vai conseguir acompanhar ao vivo?</p>
-          <p class="text-xs sm:text-sm text-muted-foreground mt-0.5">Garanta o acesso à gravação completa em formato de aulas, com 1 ano de acesso.</p>
-          <p class="text-[11px] sm:text-xs text-muted-foreground mt-2 inline-flex items-center gap-1.5">
-            <svg xmlns="http://www.w3.org/2000/svg" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="text-foreground/60"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-            <span>Vendas encerram <span class="font-semibold text-foreground">sexta, 14/08, às 23h59</span>.</span>
-          </p>
+      <figure class="hero__media">
+        <div class="hero__frame">
+          <picture>
+            <source type="image/avif" srcset="/ed9/assets/img/hero-rodrigo-800.avif 800w, /ed9/assets/img/hero-rodrigo-1200.avif 1200w" sizes="(min-width: 900px) 560px, 100vw">
+            <source type="image/webp" srcset="/ed9/assets/img/hero-rodrigo-800.webp 800w, /ed9/assets/img/hero-rodrigo-1200.webp 1200w" sizes="(min-width: 900px) 560px, 100vw">
+            <img src="/ed9/assets/img/hero-rodrigo-1200.webp" width="1200" height="670" fetchpriority="high" decoding="async"
+                 alt="Rodrigo Rosar aparece na tela de um monitor, cercado de plantas baixas, renders de interiores e paletas de materiais">
+          </picture>
         </div>
-        <a href="https://www.rodrigorosar.com.br/wpdp-aulas" target="_blank" class="bg-accent text-white text-sm font-semibold px-5 py-2.5 rounded-full hover:opacity-90 transition-opacity whitespace-nowrap shrink-0">Quero a gravação</a>
-      </div>
-    </div>
+      </figure>
+    </section>
 
-    <!-- Separator -->
-    <hr class="border-border">
+    <!-- ===== Status do evento: muda sozinho conforme a data ===== -->
+    <section class="wrap" aria-label="Status do workshop">
+      <div class="status" data-status>
 
-    <!-- Programação -->
-    <div class="py-16">
-      <h2 class="text-xl font-bold text-foreground tracking-tight text-center">Programação</h2>
-      <div class="w-8 h-[3px] bg-accent mx-auto mt-2 mb-4 rounded-full"></div>
-      <p class="text-muted-foreground mb-6 text-center">15 e 16 de agosto de 2026</p>
-      <div class="bg-card border border-border rounded-2xl overflow-hidden">
-        <table class="w-full text-sm">
-          <thead>
-            <tr class="border-b border-border">
-              <th class="text-left px-6 py-3 font-medium text-muted-foreground">Horário</th>
-              <th class="text-left px-6 py-3 font-medium text-muted-foreground">Momento</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr class="border-b border-border">
-              <td class="px-6 py-3 font-bold text-accent">09h00</td>
-              <td class="px-6 py-3 text-foreground">Início</td>
-            </tr>
-            <tr class="border-b border-border">
-              <td class="px-6 py-3 font-bold text-accent">12h00</td>
-              <td class="px-6 py-3 text-foreground">Almoço</td>
-            </tr>
-            <tr class="border-b border-border">
-              <td class="px-6 py-3 font-bold text-accent">13h30</td>
-              <td class="px-6 py-3 text-foreground">Retorno</td>
-            </tr>
-            <tr>
-              <td class="px-6 py-3 font-bold text-accent">17h00</td>
-              <td class="px-6 py-3 text-foreground">Encerramento</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-      <p class="text-sm text-muted-foreground mt-3">Ambos os dias seguem este cronograma.</p>
-    </div>
-
-    <!-- Separator -->
-    <hr class="border-border">
-
-    <!-- Depoimentos -->
-    <div class="py-16">
-      <h2 class="text-xl font-bold text-foreground tracking-tight text-center">O que acharam da nossa última edição…</h2>
-      <div class="w-8 h-[3px] bg-accent mx-auto mt-2 mb-2 rounded-full"></div>
-      <p class="text-muted-foreground mb-2 text-center">Quem viveu, não volta atrás.</p>
-      <p class="text-xs uppercase tracking-[0.15em] text-accent font-semibold text-center mb-6">Mais de 1.300 depoimentos</p>
-
-      <div class="relative" id="carousel-wrapper">
-        <div id="carousel" class="flex gap-4 overflow-x-auto pb-4 scrollbar-hide scroll-smooth snap-x snap-mandatory">
-          <div class="flex-shrink-0 w-[300px] h-[220px] sm:w-[360px] sm:h-[260px] rounded-xl overflow-hidden snap-start bg-[#F7F7F7]">
-            <img src="https://hfoutqzvtartsacbqjhg.supabase.co/storage/v1/object/public/workshop-images/testimonial-0.jpg?t=2026-03-13T17:51:28.359Z" alt="Depoimento 1" class="w-full h-full object-contain">
-          </div>
-          <div class="flex-shrink-0 w-[300px] h-[220px] sm:w-[360px] sm:h-[260px] rounded-xl overflow-hidden snap-start bg-[#F7F7F7]">
-            <img src="https://hfoutqzvtartsacbqjhg.supabase.co/storage/v1/object/public/workshop-images/testimonial-1.jpg?t=2026-03-13T17:51:30.208Z" alt="Depoimento 2" class="w-full h-full object-contain">
-          </div>
-          <div class="flex-shrink-0 w-[300px] h-[220px] sm:w-[360px] sm:h-[260px] rounded-xl overflow-hidden snap-start bg-[#F7F7F7]">
-            <img src="https://hfoutqzvtartsacbqjhg.supabase.co/storage/v1/object/public/workshop-images/testimonial-2.jpg?t=2026-03-13T17:51:32.233Z" alt="Depoimento 3" class="w-full h-full object-contain">
-          </div>
-          <div class="flex-shrink-0 w-[300px] h-[220px] sm:w-[360px] sm:h-[260px] rounded-xl overflow-hidden snap-start bg-[#F7F7F7]">
-            <img src="https://hfoutqzvtartsacbqjhg.supabase.co/storage/v1/object/public/workshop-images/testimonial-3.jpg?t=2026-03-13T17:51:35.224Z" alt="Depoimento 4" class="w-full h-full object-contain">
-          </div>
-          <div class="flex-shrink-0 w-[300px] h-[220px] sm:w-[360px] sm:h-[260px] rounded-xl overflow-hidden snap-start bg-[#F7F7F7]">
-            <img src="https://hfoutqzvtartsacbqjhg.supabase.co/storage/v1/object/public/workshop-images/testimonial-4.jpg?t=2026-03-13T17:51:38.167Z" alt="Depoimento 5" class="w-full h-full object-contain">
-          </div>
-          <div class="flex-shrink-0 w-[300px] h-[220px] sm:w-[360px] sm:h-[260px] rounded-xl overflow-hidden snap-start bg-[#F7F7F7]">
-            <img src="https://hfoutqzvtartsacbqjhg.supabase.co/storage/v1/object/public/workshop-images/testimonial-5.jpg?t=2026-03-13T17:51:41.255Z" alt="Depoimento 6" class="w-full h-full object-contain">
-          </div>
-          <div class="flex-shrink-0 w-[300px] h-[220px] sm:w-[360px] sm:h-[260px] rounded-xl overflow-hidden snap-start bg-[#F7F7F7]">
-            <img src="https://hfoutqzvtartsacbqjhg.supabase.co/storage/v1/object/public/workshop-images/testimonial-6.jpg?t=2026-03-13T17:51:55.368Z" alt="Depoimento 7" class="w-full h-full object-contain">
-          </div>
-          <div class="flex-shrink-0 w-[300px] h-[220px] sm:w-[360px] sm:h-[260px] rounded-xl overflow-hidden snap-start bg-[#F7F7F7]">
-            <img src="https://hfoutqzvtartsacbqjhg.supabase.co/storage/v1/object/public/workshop-images/testimonial-7.jpg?t=2026-03-13T17:52:02.696Z" alt="Depoimento 8" class="w-full h-full object-contain">
-          </div>
-          <div class="flex-shrink-0 w-[300px] h-[220px] sm:w-[360px] sm:h-[260px] rounded-xl overflow-hidden snap-start bg-[#F7F7F7]">
-            <img src="https://hfoutqzvtartsacbqjhg.supabase.co/storage/v1/object/public/workshop-images/testimonial-8.jpg?t=2026-03-13T17:52:09.829Z" alt="Depoimento 9" class="w-full h-full object-contain">
-          </div>
-          <div class="flex-shrink-0 w-[300px] h-[220px] sm:w-[360px] sm:h-[260px] rounded-xl overflow-hidden snap-start bg-[#F7F7F7]">
-            <img src="https://hfoutqzvtartsacbqjhg.supabase.co/storage/v1/object/public/workshop-images/testimonial-9.jpg?t=2026-03-13T17:52:17.802Z" alt="Depoimento 10" class="w-full h-full object-contain">
-          </div>
-          <div class="flex-shrink-0 w-[300px] h-[220px] sm:w-[360px] sm:h-[260px] rounded-xl overflow-hidden snap-start bg-[#F7F7F7]">
-            <img src="https://hfoutqzvtartsacbqjhg.supabase.co/storage/v1/object/public/workshop-images/testimonial-10.jpg?t=2026-03-13T17:52:22.714Z" alt="Depoimento 11" class="w-full h-full object-contain">
-          </div>
-          <div class="flex-shrink-0 w-[300px] h-[220px] sm:w-[360px] sm:h-[260px] rounded-xl overflow-hidden snap-start bg-[#F7F7F7]">
-            <img src="https://hfoutqzvtartsacbqjhg.supabase.co/storage/v1/object/public/workshop-images/testimonial-11.jpg?t=2026-03-13T17:52:26.041Z" alt="Depoimento 12" class="w-full h-full object-contain">
+        <div data-fase="antes">
+          <p class="status__tag">Contagem para o Dia 1</p>
+          <h2>A sala abre <em>sábado, 23 de janeiro</em>, às 8h</h2>
+          <p>A aula começa às 9h. Salve as datas na sua agenda para não perder o horário.</p>
+          <div class="status__actions">
+            <a class="btn btn--light" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Workshop%20Projeto%20de%20Primeira%20%2B%20IA&amp;dates=20270123T120000Z%2F20270123T200000Z&amp;recur=RRULE%3AFREQ%3DDAILY%3BCOUNT%3D2&amp;details=Ao%20vivo%20no%20Zoom.%20A%20sala%20abre%20%C3%A0s%208h%20e%20a%20aula%20come%C3%A7a%20%C3%A0s%209h.%20Central%20do%20workshop%3A%20https%3A%2F%2Fcentraldelinks.rodrigorosar.com.br%2F&amp;location=Zoom" target="_blank" rel="noopener">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M12 14v4M10 16h4"/></svg>
+              Salvar no Google Agenda
+            </a>
           </div>
         </div>
 
-        <!-- Carousel Buttons -->
-        <button onclick="scrollCarousel(-1)" class="absolute left-0 top-1/2 -translate-y-1/2 -translate-x-3 w-10 h-10 bg-card border border-border rounded-full flex items-center justify-center shadow-md text-foreground hover:text-accent transition-colors hidden sm:flex">
-          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
-        </button>
-        <button onclick="scrollCarousel(1)" class="absolute right-0 top-1/2 -translate-y-1/2 translate-x-3 w-10 h-10 bg-card border border-border rounded-full flex items-center justify-center shadow-md text-foreground hover:text-accent transition-colors hidden sm:flex">
-          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+        <div data-fase="dia1" hidden>
+          <p class="status__tag"><span class="live" aria-hidden="true"></span>Dia 1 acontecendo hoje</p>
+          <h2>A sala do Zoom <em>está aberta</em></h2>
+          <p>A aula começa às 9h. Entre alguns minutos antes para se acomodar.</p>
+          <div class="status__actions">
+            <a class="btn btn--light" href="https://www.rodrigorosar.com.br/workshop-dia1" target="_blank" rel="noopener">Entrar na sala do Dia 1
+              <svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+            <a class="btn btn--line-dark" href="/ed9/central-links.html">Materiais da aula</a>
+          </div>
+        </div>
+
+        <div data-fase="intervalo" hidden>
+          <p class="status__tag">Amanhã tem mais</p>
+          <h2>A sala do Dia 2 abre <em>domingo</em>, às 8h</h2>
+          <p>Os materiais do Dia 1 continuam na Central de Links, na ordem em que apareceram na aula.</p>
+          <div class="status__actions">
+            <a class="btn btn--light" href="/ed9/central-links.html">Ver materiais do Dia 1
+              <svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div data-fase="dia2" hidden>
+          <p class="status__tag"><span class="live" aria-hidden="true"></span>Dia 2 acontecendo hoje</p>
+          <h2>A sala do Zoom <em>está aberta</em></h2>
+          <p>A aula começa às 9h. Fique até o fim: o presente de quem chega ao encerramento libera à tarde.</p>
+          <div class="status__actions">
+            <a class="btn btn--light" href="https://www.rodrigorosar.com.br/workshop-dia2" target="_blank" rel="noopener">Entrar na sala do Dia 2
+              <svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+            <a class="btn btn--line-dark" href="/ed9/central-links.html">Materiais da aula</a>
+          </div>
+        </div>
+
+        <div data-fase="depois" hidden>
+          <p class="status__tag">Workshop encerrado</p>
+          <h2>Obrigado por viver <em>esses dois dias</em> com a gente</h2>
+          <p>Os materiais dos dois dias estão na Central de Links.</p>
+          <div class="status__actions">
+            <a class="btn btn--light" href="/ed9/central-links.html">Abrir a Central de Links
+              <svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Relógio das fases "antes" e "intervalo" (fica na coluna da direita do cartão) -->
+        <div class="clock" data-clock hidden aria-hidden="true">
+          <div class="clock__cell" data-u="d"><span class="clock__num">0</span><span class="clock__lbl">dias</span></div>
+          <div class="clock__cell" data-u="h"><span class="clock__num">00</span><span class="clock__lbl">horas</span></div>
+          <div class="clock__cell" data-u="m"><span class="clock__num">00</span><span class="clock__lbl">min</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Passos antes do workshop ===== -->
+    <section class="wrap block" aria-labelledby="t-passos">
+      <div class="block__head tasks-head" data-reveal>
+        <div>
+          <h2 id="t-passos" class="h2">Antes do workshop</h2>
+          <p class="sub">Três passos para chegar pronto no sábado. Quando terminar um, marque como feito.</p>
+        </div>
+        <div class="meter" id="progress-track" role="progressbar" aria-labelledby="progress-text" aria-valuemin="0" aria-valuemax="3" aria-valuenow="0">
+          <p class="meter__txt" id="progress-text"><strong data-feitos>0</strong> de 3 feitos</p>
+          <div class="meter__segs" aria-hidden="true"><span></span><span></span><span></span></div>
+        </div>
+      </div>
+
+      <ol class="tasks" data-steps="wpdp09-progress">
+        <li class="task" data-card="pre-evento" data-reveal style="--i:0">
+          <a class="task__link" href="/ed9/pre-evento.html">
+            <span class="task__top">
+              <span class="task__icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4M10 9H8M16 13H8M16 17H8"/></svg></span>
+              <span class="task__n" aria-hidden="true">Passo 1</span>
+            </span>
+            <span class="task__title">Leia o pré-evento</span>
+            <span class="task__desc">Horários, o que acontece em cada dia e como preparar o seu cantinho.</span>
+            <span class="task__cta">Abrir o pré-evento <svg class="arrow" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+          </a>
+          <button type="button" class="task__check" aria-pressed="false">
+            <span class="task__box"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5"/></svg></span>
+            <span class="task__off">Marcar como feito</span><span class="task__on">Feito</span>
+            <span class="sr"> · Leia o pré-evento</span>
+          </button>
+        </li>
+        <li class="task" data-card="grupo-vip" data-reveal style="--i:1">
+          <a class="task__link" href="https://chat.whatsapp.com/LPAE67vHNvF3yVI8mwU6Mt" target="_blank" rel="noopener">
+            <span class="task__top">
+              <span class="task__icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.6-.91-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.62.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.18-1.41-.08-.13-.27-.2-.57-.35M12.05 21.8h-.01a9.9 9.9 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37A9.86 9.86 0 0 1 2.16 11.9c0-5.45 4.44-9.88 9.9-9.88 2.63 0 5.12 1.03 6.98 2.9a9.82 9.82 0 0 1 2.9 6.99c0 5.45-4.44 9.89-9.89 9.89M20.46 3.49A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.9c0 2.09.55 4.14 1.59 5.94L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.17-1.24-6.16-3.48-8.41Z"/></svg></span>
+              <span class="task__n" aria-hidden="true">Passo 2</span>
+            </span>
+            <span class="task__title">Entre no grupo VIP</span>
+            <span class="task__desc">É pelo WhatsApp que chegam os avisos e o link da sala no dia.</span>
+            <span class="task__cta">Entrar no grupo <svg class="arrow" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+          </a>
+          <button type="button" class="task__check" aria-pressed="false">
+            <span class="task__box"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5"/></svg></span>
+            <span class="task__off">Marcar como feito</span><span class="task__on">Feito</span>
+            <span class="sr"> · Entre no grupo VIP</span>
+          </button>
+        </li>
+        <li class="task" data-card="central-links" data-reveal style="--i:2">
+          <a class="task__link" href="/ed9/central-links.html">
+            <span class="task__top">
+              <span class="task__icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></span>
+              <span class="task__n" aria-hidden="true">Passo 3</span>
+            </span>
+            <span class="task__title">Conheça a Central de Links</span>
+            <span class="task__desc">A sala do Zoom e os materiais de cada bloco, liberados durante a aula.</span>
+            <span class="task__cta">Abrir a central <svg class="arrow" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+          </a>
+          <button type="button" class="task__check" aria-pressed="false">
+            <span class="task__box"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5"/></svg></span>
+            <span class="task__off">Marcar como feito</span><span class="task__on">Feito</span>
+            <span class="sr"> · Conheça a Central de Links</span>
+          </button>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ===== Programação ===== -->
+    <section class="block block--wash" aria-labelledby="t-prog">
+      <div class="wrap">
+        <div class="block__head" data-reveal>
+          <h2 id="t-prog" class="h2">Programação</h2>
+          <p class="sub">Os dois dias vão das 9h às 17h, com almoço das 12h às 14h. A ordem dos blocos pode mudar um pouco durante a aula.</p>
+        </div>
+
+        <div class="days">
+          <article class="day" data-reveal style="--i:0">
+            <span class="day__tag">Dia 1 · sábado, 23/01</span>
+            <h3 class="day__title">Processo de Projeto</h3>
+            <p class="day__promise">Você vai sair com um método claro para aprovar projetos em duas reuniões.</p>
+            <ol class="agenda">
+              <li class="agenda__slot">
+                <time datetime="09:00">09h00</time>
+                <div>
+                  <p class="agenda__label">Manhã · método e processos</p>
+                <ul class="agenda__topics">
+                  <li>Escritório de Primeira x Escritório de Segunda</li>
+                  <li>Os 4 pilares do profissional de primeira</li>
+                  <li>Mapeamento de processos na prática</li>
+                  <li>Documentação profissional</li>
+                </ul>
+                </div>
+              </li>
+              <li class="agenda__slot is-break">
+                <time datetime="12:00">12h00</time>
+                <div>
+                  <p class="agenda__label">Almoço</p>
+                </div>
+              </li>
+              <li class="agenda__slot">
+                <time datetime="14:00">14h00</time>
+                <div>
+                  <p class="agenda__label">Tarde · mão na massa com o Claude</p>
+                <ul class="agenda__topics">
+                  <li>Fundamentos de IA</li>
+                  <li>Claude na prática</li>
+                  <li>Seu processo documentado com IA</li>
+                  <li>Sua primeira skill</li>
+                  <li>O Claude fazendo a gestão de tarefas</li>
+                </ul>
+                </div>
+              </li>
+              <li class="agenda__slot is-break">
+                <time datetime="17:00">17h00</time>
+                <div>
+                  <p class="agenda__label">Encerramento</p>
+                </div>
+              </li>
+            </ol>
+          </article>
+          <article class="day" data-reveal style="--i:1">
+            <span class="day__tag">Dia 2 · domingo, 24/01</span>
+            <h3 class="day__title">IA no processo de projeto</h3>
+            <p class="day__promise">Você vai plugar a IA no seu processo real e sair com tudo configurado.</p>
+            <ol class="agenda">
+              <li class="agenda__slot">
+                <time datetime="09:00">09h00</time>
+                <div>
+                  <p class="agenda__label">Manhã · o processo de projeto com IA</p>
+                <ul class="agenda__topics">
+                  <li>O método Projeto de Primeira e as macro etapas</li>
+                  <li>Processo de projeto otimizado com IA</li>
+                  <li>Detalhamento do executivo com IA</li>
+                </ul>
+                </div>
+              </li>
+              <li class="agenda__slot is-break">
+                <time datetime="12:00">12h00</time>
+                <div>
+                  <p class="agenda__label">Almoço</p>
+                </div>
+              </li>
+              <li class="agenda__slot">
+                <time datetime="14:00">14h00</time>
+                <div>
+                  <p class="agenda__label">Tarde · ferramentas, render e imagens</p>
+                <ul class="agenda__topics">
+                  <li>Criar as suas próprias ferramentas, sem programar</li>
+                  <li>Render em um clique</li>
+                  <li>Imagens e vídeos</li>
+                  <li>Dúvidas e encerramento</li>
+                </ul>
+                </div>
+              </li>
+              <li class="agenda__slot is-break">
+                <time datetime="17:00">17h00</time>
+                <div>
+                  <p class="agenda__label">Encerramento</p>
+                </div>
+              </li>
+            </ol>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Venda da gravação (desligada até definir a data, ver GRAVACAO_FIM em central.js) ===== -->
+    <section class="wrap wrap--narrow" aria-label="Gravação do workshop" data-oferta-gravacao hidden>
+      <div class="offer" style="margin-top: 64px;">
+        <div>
+          <p class="h3">Não vai conseguir acompanhar ao vivo?</p>
+          <p>Garanta a gravação completa em formato de aulas, com um ano de acesso.</p>
+        </div>
+        <a class="btn" href="https://www.rodrigorosar.com.br/wpdp-aulas" target="_blank" rel="noopener">Quero a gravação</a>
+      </div>
+    </section>
+
+    <!-- ===== Depoimentos ===== -->
+    <section class="block" aria-labelledby="t-dep">
+      <div class="wrap">
+        <div class="block__head" data-reveal>
+          <h2 id="t-dep" class="h2">O que contam as turmas anteriores</h2>
+          <p class="sub">Comentários deixados ao vivo, durante e depois das edições passadas.</p>
+        </div>
+      </div>
+      <div class="marquee" data-marquee data-reveal>
+        <ul class="marquee__track" aria-label="Depoimentos das turmas anteriores">
+          <li><figure><img src="/ed9/assets/img/depoimento-01.webp" width="720" height="218" loading="lazy" decoding="async" alt="Depoimento de participante de edição anterior do workshop"></figure></li>
+          <li><figure><img src="/ed9/assets/img/depoimento-02.webp" width="720" height="306" loading="lazy" decoding="async" alt="Depoimento de participante de edição anterior do workshop"></figure></li>
+          <li><figure><img src="/ed9/assets/img/depoimento-03.webp" width="720" height="249" loading="lazy" decoding="async" alt="Depoimento de participante de edição anterior do workshop"></figure></li>
+          <li><figure><img src="/ed9/assets/img/depoimento-04.webp" width="720" height="276" loading="lazy" decoding="async" alt="Depoimento de participante de edição anterior do workshop"></figure></li>
+          <li><figure><img src="/ed9/assets/img/depoimento-05.webp" width="720" height="331" loading="lazy" decoding="async" alt="Depoimento: “Estou participando do workshop e nessa primeira parte eu já consegui mudar muita coisa na forma de pensar a minha rotina de trabalho.”"></figure></li>
+          <li><figure><img src="/ed9/assets/img/depoimento-06.webp" width="720" height="247" loading="lazy" decoding="async" alt="Depoimento de participante de edição anterior do workshop"></figure></li>
+          <li><figure><img src="/ed9/assets/img/depoimento-07.webp" width="720" height="220" loading="lazy" decoding="async" alt="Depoimento de participante de edição anterior do workshop"></figure></li>
+          <li><figure><img src="/ed9/assets/img/depoimento-08.webp" width="720" height="241" loading="lazy" decoding="async" alt="Depoimento de participante de edição anterior do workshop"></figure></li>
+          <li><figure><img src="/ed9/assets/img/depoimento-09.webp" width="720" height="247" loading="lazy" decoding="async" alt="Depoimento de participante de edição anterior do workshop"></figure></li>
+          <li><figure><img src="/ed9/assets/img/depoimento-10.webp" width="720" height="270" loading="lazy" decoding="async" alt="Depoimento de participante de edição anterior do workshop"></figure></li>
+          <li><figure><img src="/ed9/assets/img/depoimento-11.webp" width="720" height="238" loading="lazy" decoding="async" alt="Depoimento de participante de edição anterior do workshop"></figure></li>
+          <li><figure><img src="/ed9/assets/img/depoimento-12.webp" width="720" height="253" loading="lazy" decoding="async" alt="Depoimento de participante de edição anterior do workshop"></figure></li>
+        </ul>
+      </div>
+      <div class="wrap reel-ctrl">
+        <p class="stat"><strong>Mais de 1.300 depoimentos</strong> nas edições anteriores</p>
+        <button type="button" class="icon-btn" data-marquee-toggle aria-pressed="false" aria-label="Pausar os depoimentos">
+          <svg class="i-pause" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>
+          <svg class="i-play" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.4-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5Z"/></svg>
         </button>
       </div>
+    </section>
+
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot__in">
+      <div>
+        <p class="foot__name">Workshop Projeto de Primeira + IA</p>
+        <p>Precisa de ajuda com acesso, Zoom ou grupo? A equipe responde pelo WhatsApp.</p>
+      </div>
+      <a class="btn btn--ghost" href="https://www.rodrigorosar.com.br/suporte" target="_blank" rel="noopener">Falar com o suporte</a>
     </div>
-
-    <!-- Footer -->
-    <footer class="mt-16 py-6 text-center">
-      <p class="text-[11px] uppercase tracking-[0.2em] text-border mb-3">Workshop Projeto de Primeira + IA</p>
-      <p class="text-sm text-muted-foreground">Precisa de ajuda?</p>
-      <a href="https://www.rodrigorosar.com.br/suporte" target="_blank" class="text-sm text-foreground underline transition-all duration-200 hover:text-accent cursor-pointer">Fale com o suporte</a>
-    </footer>
-
-  </div>
-
-  <script>
-    function scrollCarousel(direction) {
-      const carousel = document.getElementById('carousel');
-      const scrollAmount = 380;
-      carousel.scrollBy({ left: direction * scrollAmount, behavior: 'smooth' });
-    }
-
-    // Progress tracking
-    const CARDS = ['pre-evento', 'credenciamento', 'grupo-vip', 'central-links'];
-    const STORAGE_KEY = 'wpdp-progress';
-
-    function getChecked() {
-      try { return JSON.parse(localStorage.getItem(STORAGE_KEY)) || []; }
-      catch { return []; }
-    }
-
-    function saveChecked(checked) {
-      localStorage.setItem(STORAGE_KEY, JSON.stringify(checked));
-    }
-
-    function toggleCheck(cardId) {
-      const checked = getChecked();
-      const idx = checked.indexOf(cardId);
-      if (idx === -1) checked.push(cardId);
-      else checked.splice(idx, 1);
-      saveChecked(checked);
-      updateUI();
-    }
-
-    function updateUI() {
-      const checked = getChecked();
-      const pct = Math.round((checked.length / CARDS.length) * 100);
-
-      document.getElementById('progress-text').textContent = pct + '%';
-      document.getElementById('progress-bar').style.width = pct + '%';
-
-      document.querySelectorAll('.check-btn').forEach(btn => {
-        const card = btn.getAttribute('data-card');
-        const isChecked = checked.includes(card);
-        if (isChecked) {
-          btn.style.backgroundColor = '#0F766E';
-          btn.style.borderColor = '#0F766E';
-          btn.innerHTML = '<svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>';
-        } else {
-          btn.style.backgroundColor = '#F5F4F0';
-          btn.style.borderColor = '#D3D1C7';
-          btn.innerHTML = '';
-        }
-      });
-    }
-
-    // Init on load
-    updateUI();
-
-    // ============================================================
-    // CTA Gravação — vendas encerram 14/08 23h59 BRT (= 15/08 02:59 UTC)
-    // Card some automaticamente após o boundary.
-    // ============================================================
-    const SALES_END_UTC = Date.UTC(2026, 7, 15, 2, 59, 0);
-
-    function applySalesGate() {
-      try {
-        const card = document.getElementById('cta-gravacao');
-        if (!card) return;
-        card.style.display = Date.now() >= SALES_END_UTC ? 'none' : '';
-      } catch (e) { console.error('[sales-gate]', e); }
-    }
-
-    function scheduleSalesEnd() {
-      const delay = SALES_END_UTC - Date.now() + 500;
-      if (delay <= 0 || delay > 2147483000) return;
-      setTimeout(applySalesGate, delay);
-    }
-
-    applySalesGate();
-    scheduleSalesEnd();
-    setInterval(applySalesGate, 15000);
-    document.addEventListener('visibilitychange', function () { if (!document.hidden) applySalesGate(); });
-    window.addEventListener('focus',    applySalesGate);
-    window.addEventListener('pageshow',  applySalesGate);
-  </script>
+  </footer>
 </body>
 </html>

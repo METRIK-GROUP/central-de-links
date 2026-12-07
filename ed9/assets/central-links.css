@@ -1,0 +1,156 @@
+/* Central de Links · Ed. 9. Componentes próprios desta página (carrega depois de central.css). */
+
+.cl { max-width: 780px; padding-bottom: clamp(48px, 8vw, 88px); }
+
+/* ---------- cabeçalho fixo com atalhos ---------- */
+.topbar--cl .topbar__in { min-height: 60px; gap: 8px; }
+.topbar--cl .back { flex: none; }
+.jump {
+  display: flex; gap: 4px; overflow-x: auto; scrollbar-width: none; margin-right: calc(var(--gutter) * -1);
+  padding-right: var(--gutter); -webkit-mask-image: linear-gradient(90deg, #000 85%, transparent);
+  mask-image: linear-gradient(90deg, #000 85%, transparent);
+}
+.jump::-webkit-scrollbar { display: none; }
+@media (min-width: 640px) { .jump { margin-right: 0; padding-right: 0; -webkit-mask-image: none; mask-image: none; } }
+.jump a {
+  flex: none; display: inline-flex; align-items: center; min-height: 40px; padding: 0 14px; border-radius: 999px;
+  font-size: 14px; font-weight: 500; color: var(--muted); text-decoration: none; white-space: nowrap;
+  transition: background-color var(--t-mid) var(--ease-out), color var(--t-mid) var(--ease-out);
+}
+.jump a:hover { color: var(--ink); background: var(--wash); }
+.jump a[aria-current] { color: var(--teal); background: var(--teal-soft); }
+/* quando o muro sobe, ou no modo #alunos, o central.js marca com [hidden] os atalhos do que sumiu */
+.jump[hidden], .jump a[hidden] { display: none; }
+
+.cl .page-head { padding-inline: 0; }
+
+/* ---------- ao vivo ---------- */
+.live {
+  position: relative; isolation: isolate; overflow: hidden; border-radius: var(--r-lg); color: #fff;
+  background:
+    radial-gradient(110% 90% at 100% 0%, rgba(15, 118, 110, 0.5) 0%, rgba(15, 118, 110, 0) 58%),
+    var(--night);
+  padding: clamp(22px, 5vw, 36px); margin-bottom: clamp(56px, 9vw, 88px);
+}
+.live__title { font-weight: 600; font-size: clamp(1.45rem, 4vw, 1.9rem); line-height: 1.15; letter-spacing: -0.025em; margin: 0; }
+.live__sub { margin: 8px 0 22px; color: var(--night-text); }
+.live__sub b { color: #fff; }
+.live__days { display: grid; gap: 12px; }
+@media (min-width: 640px) { .live__days { grid-template-columns: 1fr 1fr; } }
+.live-day { border-radius: var(--r-md); padding: 18px; background: rgba(255, 255, 255, 0.04); box-shadow: inset 0 0 0 1px var(--night-line); display: grid; gap: 12px; align-content: start; }
+.live-day__top { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.live-day__n { font-weight: 600; font-size: 1.0625rem; }
+.live-day__when { font-size: 13px; color: var(--night-muted); }
+.live-chip { display: inline-flex; align-items: center; gap: 8px; padding: 4px 10px; border-radius: 999px; background: rgba(239, 68, 68, 0.14); color: #FCA5A5; font-size: 13px; font-weight: 600; }
+.live-chip__dot { width: 7px; height: 7px; border-radius: 50%; background: var(--live); }
+.live-day__msg { margin: 0 0 14px; color: var(--night-text); font-size: 15px; line-height: 1.5; }
+.live-day__msg b { color: #fff; }
+.live-day__soon { display: inline-flex; align-items: center; gap: 8px; min-height: 36px; padding: 0 14px; border-radius: 999px; background: rgba(255, 255, 255, 0.06); color: var(--night-muted); font-size: 14px; font-weight: 500; }
+
+/* ---------- cabeçalhos de seção ---------- */
+.cl-head { margin: clamp(56px, 9vw, 88px) 0 8px; }
+.cl-head:first-child { margin-top: 0; }
+.dayhead { margin: clamp(36px, 6vw, 56px) 0 4px; padding-top: 24px; border-top: 1px solid var(--line); scroll-margin-top: 80px; }
+.dayhead__t { font-weight: 600; font-size: clamp(1.4rem, 3.6vw, 1.75rem); line-height: 1.15; letter-spacing: -0.025em; margin: 0; }
+.dayhead__t span { color: var(--muted); }
+.dayhead__s { margin: 6px 0 20px; color: var(--muted); font-size: 15px; }
+
+.gate-card {
+  display: grid; justify-items: center; gap: 6px; text-align: center; margin-bottom: 8px;
+  padding: clamp(28px, 6vw, 44px) 24px; border-radius: var(--r-lg); background: var(--wash);
+}
+.gate-card__icon { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; background: var(--paper); color: var(--muted); box-shadow: var(--ring); margin-bottom: 6px; }
+.gate-card__t { margin: 0; font-weight: 600; }
+.gate-card__s { margin: 0; color: var(--muted); font-size: 15px; }
+
+/* marcador de bloco: a ordem é a da aula, por isso numerado */
+.mk { display: flex; align-items: baseline; gap: 12px; padding: 28px 0 6px; }
+.mk__n { font-size: 1.125rem; font-weight: 600; line-height: 1; letter-spacing: -0.02em; color: var(--teal); font-variant-numeric: tabular-nums; }
+.mk__t { font-weight: 600; font-size: 15px; color: var(--ink); }
+.mk::after { content: ''; flex: 1; height: 1px; background: var(--line); align-self: center; }
+
+.lockrow {
+  display: flex; align-items: center; gap: 10px; min-height: 54px; padding: 8px 10px 8px 18px;
+  border-radius: var(--r-md); background: var(--wash); color: var(--muted); font-size: 14.5px;
+}
+.lockrow svg { flex: none; }
+.lockrow__when { margin-left: auto; padding: 6px 12px; border-radius: 999px; background: var(--paper); box-shadow: var(--ring); color: var(--ink-2); font-size: 13px; font-weight: 600; white-space: nowrap; }
+
+/* ---------- acordeões de material ---------- */
+.acc { border-radius: var(--r-md); background: var(--paper); box-shadow: var(--lift-1); transition: box-shadow var(--t-mid) var(--ease-out); }
+.acc[open] { box-shadow: var(--lift-2); }
+.acc__sum {
+  display: flex; align-items: center; gap: 12px; min-height: 58px; padding: 14px 18px; cursor: pointer; list-style: none;
+  border-radius: var(--r-md); -webkit-tap-highlight-color: transparent;
+}
+.acc__sum::-webkit-details-marker { display: none; }
+.acc__sum .chevron { flex: none; color: var(--teal); transition: transform var(--t-mid) var(--ease-out); }
+.acc[open] > .acc__sum .chevron { transform: rotate(90deg); }
+.acc__sum > span { font-size: 15.5px !important; font-weight: 600 !important; line-height: 1.4; }
+@media (hover: hover) and (pointer: fine) { .acc__sum:hover > span { color: var(--teal); } }
+
+/* ---------- prompts copiáveis ---------- */
+.prompt-wrapper { position: relative; margin-bottom: 12px; }
+.prompt-wrapper:last-child { margin-bottom: 0; }
+.prompt-block {
+  max-height: 22em; overflow: auto; overscroll-behavior: contain;
+  background: #FAFAF8; border-radius: 12px; box-shadow: inset 0 0 0 1px var(--line);
+  padding: 16px 56px 16px 16px; font-size: 13.5px; line-height: 1.7; color: var(--ink-2);
+  white-space: pre-wrap; overflow-wrap: anywhere;
+}
+.prompt-label { font-size: 13px; font-weight: 600; color: var(--teal); margin: 0 0 6px; }
+.copy-btn {
+  position: absolute; top: 10px; right: 10px; display: grid; place-items: center; width: 40px; height: 40px;
+  border: 0; border-radius: 10px; cursor: pointer; background: var(--paper); color: var(--ink-2); box-shadow: var(--lift-1);
+  transition: transform var(--t-fast) var(--ease-out), box-shadow var(--t-mid) var(--ease-out), background-color var(--t-mid);
+}
+.copy-btn:hover { box-shadow: var(--lift-2); }
+.copy-btn:active { transform: scale(0.94); }
+.copy-btn.copied { background: #ECFDF5; }
+.copy-btn svg { grid-area: 1 / 1; transition: opacity var(--t-fast) var(--ease-out), transform var(--t-mid) var(--ease-out), filter var(--t-fast); }
+.copy-btn .check-icon { display: block; opacity: 0; transform: scale(0.6); filter: blur(3px); }
+.copy-btn.copied .copy-icon { display: block; opacity: 0; transform: scale(0.6); filter: blur(3px); }
+.copy-btn.copied .check-icon { opacity: 1; transform: none; filter: none; }
+
+/* ---------- glossário ---------- */
+.glossary-item { border-bottom: 1px solid var(--line); padding: 12px 0; }
+.glossary-item:last-child { border-bottom: none; }
+.glossary-num { color: var(--muted); font-size: 12px; font-weight: 600; min-width: 30px; font-variant-numeric: tabular-nums; padding-top: 2px; }
+.glossary-term { font-weight: 600; color: var(--ink); }
+.glossary-def { display: block; color: var(--muted); margin-top: 2px; }
+.glossary-sub { padding-left: 30px; }
+
+/* ---------- diagrama playbook / POP ---------- */
+.diagram-box { border: 1.5px solid var(--ink); border-radius: 10px; padding: 10px 18px; text-align: center; font-weight: 600; font-size: 13px; }
+.diagram-box-dark { background: var(--night); color: #fff; border-radius: 8px; padding: 6px 10px; font-size: 11px; font-weight: 600; text-align: center; }
+.diagram-arrow { width: 1.5px; height: 22px; background: var(--ink); margin: 0 auto; position: relative; }
+.diagram-arrow::after { content: ''; position: absolute; bottom: -4px; left: 50%; transform: translateX(-50%); border-left: 5px solid transparent; border-right: 5px solid transparent; border-top: 6px solid var(--ink); }
+.diagram-dashed { border: 1.5px dashed var(--line-2); border-radius: 12px; padding: 14px; }
+
+/* ---------- links rápidos ---------- */
+#links-rapidos .grid { gap: 12px !important; margin-top: 20px; }
+.qlink {
+  display: flex; align-items: flex-start; gap: 14px; padding: 18px; border-radius: var(--r-md);
+  background: var(--paper); box-shadow: var(--lift-1); text-decoration: none;
+  transition: box-shadow var(--t-mid) var(--ease-out), transform var(--t-mid) var(--ease-out);
+}
+.qlink svg, .qlink > span { color: var(--teal) !important; }
+.qlink:active { transform: scale(0.985); }
+@media (hover: hover) and (pointer: fine) { .qlink:hover { box-shadow: var(--lift-2); transform: translateY(-2px); } }
+
+/* links de material dentro dos acordeões: sublinhado que cresce */
+.acc a.text-accent { text-decoration: none; }
+.acc a.text-accent:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+/* conteúdo dos acordeões entra com leve fade (só onde há altura animada) */
+@supports selector(::details-content) {
+  .acc[open] > :not(summary) { animation: rise 360ms var(--ease-out) both; }
+}
+
+/* ---------- muro de acesso (depois do fim do replay aberto) ---------- */
+#muro > div { border: 0 !important; box-shadow: var(--lift-1); border-radius: var(--r-lg) !important; }
+#muro h2 { font-weight: 600 !important; font-size: clamp(1.45rem, 4.4vw, 1.85rem) !important; letter-spacing: -0.025em; line-height: 1.12 !important; }
+#muro p.uppercase { letter-spacing: 0.04em !important; text-transform: none !important; font-size: 13px !important; }
+#email-acesso { min-height: 48px; border-radius: 999px !important; padding-inline: 18px !important; font-size: 16px !important; }
+#email-acesso:focus { box-shadow: 0 0 0 3px var(--teal-soft); }
+#btn-acesso { min-height: 48px; border-radius: 999px !important; }

@@ -2,97 +2,81 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0E1514">
 <title>Workshop PDP + IA · Acesso ao Dia 2</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" sizes="64x64" href="/ed9/assets/img/favicon-64.png">
+<link rel="preload" href="/ed9/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/ed9/assets/central.css?v=20261207">
 <style>
-  * { box-sizing: border-box; }
-  html, body { margin: 0; min-height: 100%; }
   body {
-    min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center;
-    padding: 32px 20px; background: #0a0a0b; color: #fff;
-    font-family: Inter, "Segoe UI", Arial, sans-serif;
-    background-image:
-      radial-gradient(circle at 50% 35%, rgba(15,118,110,.38) 0%, rgba(15,118,110,.10) 34%, rgba(15,118,110,0) 62%),
-      linear-gradient(rgba(45,212,191,.06) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(45,212,191,.06) 1px, transparent 1px);
-    background-size: auto, 56px 56px, 56px 56px;
+    min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: column; align-items: center; justify-content: center;
+    gap: 28px; padding: 40px 20px; color: #fff;
+    background:
+      radial-gradient(70% 55% at 50% 30%, rgba(15,118,110,.42) 0%, rgba(15,118,110,0) 70%),
+      radial-gradient(50% 40% at 50% 100%, rgba(45,212,191,.08) 0%, rgba(45,212,191,0) 70%),
+      var(--night);
   }
-  .logo { height: 40px; margin-bottom: 28px; opacity: .95; }
-  .card {
-    width: 100%; max-width: 640px; padding: 40px 36px; border-radius: 24px; text-align: center;
-    background: linear-gradient(160deg, rgba(22,28,31,.92), rgba(12,16,18,.95));
-    border: 1px solid rgba(255,255,255,.14);
-    box-shadow: 0 30px 80px rgba(0,0,0,.55), 0 0 90px rgba(15,118,110,.18);
+  .room {
+    width: 100%; max-width: 620px; text-align: center; border-radius: var(--r-lg);
+    padding: clamp(30px, 6vw, 48px) clamp(20px, 5vw, 44px);
+    background: linear-gradient(180deg, rgba(255,255,255,.05), rgba(255,255,255,.02));
+    box-shadow: inset 0 0 0 1px var(--night-line);
   }
   .pill {
-    display: inline-flex; align-items: center; gap: 10px; padding: 8px 18px; margin-bottom: 22px;
-    border: 1px solid rgba(255,255,255,.22); border-radius: 999px; background: rgba(10,10,11,.55);
-    font-size: 14px; font-weight: 600; color: #e7eceb;
+    display: inline-flex; align-items: center; gap: 10px; margin-bottom: 22px; padding: 8px 16px; border-radius: 999px;
+    background: rgba(255,255,255,.05); box-shadow: inset 0 0 0 1px var(--night-line);
+    font-size: 14px; font-weight: 600; color: var(--night-text);
   }
-  .dot { width: 9px; height: 9px; border-radius: 50%; background: #14b8a6; box-shadow: 0 0 12px #14b8a6; }
-  h1 { margin: 0 0 12px; font-size: 34px; line-height: 1.15; font-weight: 700; letter-spacing: -1px; text-wrap: balance; }
-  h1 span { color: #2dd4bf; }
-  .lead { margin: 0 0 28px; font-size: 17px; line-height: 1.5; color: #c3cdcb; }
+  .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--teal-glow); box-shadow: 0 0 0 4px rgba(45,212,191,.18); }
+  .room h1 { font-family: var(--sans); font-weight: 600; letter-spacing: -0.025em; font-size: clamp(2rem, 7vw, 2.9rem); line-height: 1.08; margin: 0 0 14px; }
+  .room h1 span { color: var(--teal-glow); }
+  .lead { margin: 0 0 28px; font-size: 1.0625rem; color: var(--night-text); }
   .lead b { color: #fff; }
-  .clock { display: flex; justify-content: center; gap: 10px; margin-bottom: 28px; }
-  .box {
-    flex: 1 1 0; max-width: 110px; padding: 16px 6px; border-radius: 14px;
-    background: #0a0a0b; border: 1px solid #2a3332;
-  }
-  .box strong { display: block; font-size: 36px; line-height: 1; font-weight: 700; color: #2dd4bf; font-variant-numeric: tabular-nums; }
-  .box small { display: block; margin-top: 8px; font-size: 11px; letter-spacing: 1.5px; color: #b9c4c2; }
-  .note { margin: 0 0 22px; font-size: 15px; line-height: 1.5; color: #b9c4c2; }
-  .btn {
-    display: inline-block; padding: 14px 30px; border-radius: 999px; border: 0; cursor: pointer;
-    background: #0f766e; color: #fff; text-decoration: none; font: 700 16px Inter, Arial, sans-serif;
-  }
-  .btn:hover { background: #128579; }
-  .ghost { background: transparent; border: 1px solid rgba(255,255,255,.28); }
-  .ghost:hover { background: rgba(255,255,255,.06); }
+  .clock { justify-content: center; margin-bottom: 28px; }
+  .clock__cell { flex: 1 1 0; max-width: 104px; min-width: 0; }
+  .note { margin: 0 0 24px; font-size: 15px; color: var(--night-muted); }
+  .room__name { margin: 0; font-size: 15px; font-weight: 600; letter-spacing: -0.005em; color: var(--night-text); }
   [hidden] { display: none !important; }
-  @media (max-width: 480px) {
-    .card { padding: 30px 20px; }
-    h1 { font-size: 27px; }
-    .box strong { font-size: 28px; }
-    .clock { gap: 6px; }
-  }
 </style>
 </head>
 <body>
 
-  <img class="logo" fetchpriority="high" src="https://workshop.rodrigorosar.com.br/images/Logotipo_Interiores_com_IA_opacity.webp" alt="Projeto de Primeira com IA · Workshop">
 
-  <main class="card">
-    <div class="pill"><span class="dot"></span>Acesso ao vivo · Dia 2</div>
+  <p class="room__name enter" style="--i:0">Workshop Projeto de Primeira +&nbsp;IA</p>
+
+  <main class="room enter" style="--i:1">
+    <div class="pill"><span class="dot" aria-hidden="true"></span>Acesso ao vivo · Dia 2</div>
 
     <!-- Estado 1: antes da liberação -->
     <section id="antes">
       <h1>A sala abre <span>domingo, 24 de janeiro</span>, às 8h</h1>
       <p class="lead">O workshop começa às <b>9h</b>, ao vivo, pelo Zoom.</p>
       <div class="clock" id="relogio" hidden>
-        <div class="box"><strong id="d">0</strong><small>DIAS</small></div>
-        <div class="box"><strong id="h">00</strong><small>HORAS</small></div>
-        <div class="box"><strong id="m">00</strong><small>MIN</small></div>
-        <div class="box"><strong id="s">00</strong><small>SEG</small></div>
+        <div class="clock__cell"><strong class="clock__num" id="d">0</strong><small class="clock__lbl">dias</small></div>
+        <div class="clock__cell"><strong class="clock__num" id="h">00</strong><small class="clock__lbl">horas</small></div>
+        <div class="clock__cell"><strong class="clock__num" id="m">00</strong><small class="clock__lbl">min</small></div>
+        <div class="clock__cell"><strong class="clock__num" id="s">00</strong><small class="clock__lbl">seg</small></div>
       </div>
       <p class="note">Deixe esta página aberta: quando a contagem terminar, você entra na sala automaticamente.</p>
-      <a class="btn ghost" href="https://chat.whatsapp.com/LPAE67vHNvF3yVI8mwU6Mt" target="_blank" rel="noopener">Entrar no grupo do WhatsApp</a>
+      <a class="btn btn--line-dark" href="https://chat.whatsapp.com/LPAE67vHNvF3yVI8mwU6Mt" target="_blank" rel="noopener">Entrar no grupo do WhatsApp</a>
     </section>
 
     <!-- Estado 2: hora de entrar (a página recarrega e o servidor redireciona para o Zoom) -->
     <section id="abrindo" hidden>
       <h1>A sala <span>está abrindo</span></h1>
       <p class="lead">Se você não for levado ao Zoom em alguns segundos, clique no botão abaixo.</p>
-      <a class="btn" id="entrar" href="https://www.rodrigorosar.com.br/workshop-dia2">Entrar na sala</a>
+      <a class="btn btn--light" id="entrar" href="https://www.rodrigorosar.com.br/workshop-dia2">Entrar na sala
+        <svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
     </section>
 
     <!-- Estado 3: depois do evento -->
     <section id="encerrado" hidden>
       <h1>O Dia 2 do workshop <span>foi encerrado</span></h1>
-      <p class="lead">Obrigado por participar.</p>
+      <p class="lead">Obrigado por participar. Os materiais estão na central do workshop.</p>
+      <a class="btn btn--line-dark" href="/ed9/central-links.html">Abrir a Central de Links</a>
     </section>
   </main>
 

@@ -1416,6 +1416,18 @@ O resultado final deve transmitir a sensação de um vídeo editorial de arquite
     function precisaMuro() {
       return Date.now() >= VIRADA && !liberado();
     }
+    // Link de liberação para o suporte: ?chave=suporte-k7m2 grava o selo e limpa a URL.
+    var CHAVE_SUPORTE = 'suporte-k7m2';
+    try {
+      var params = new URLSearchParams(location.search);
+      if (params.get('chave') === CHAVE_SUPORTE) {
+        localStorage.setItem(SELO, 'ok');
+        params.delete('chave');
+        var resto = params.toString();
+        history.replaceState(null, '', location.pathname + (resto ? '?' + resto : '') + location.hash);
+      }
+    } catch (e) { /* sem localStorage: segue com o muro normal */ }
+
     function aplica() {
       var travado = precisaMuro();
       muro.style.display = travado ? '' : 'none';
